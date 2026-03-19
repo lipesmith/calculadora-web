@@ -1,0 +1,167 @@
+.botoes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn-n7 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n8 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n9 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n4 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n5 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n6 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n1 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n2 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n3 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-n0 {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-adicao {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-subtracao {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-divisao {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-multiplicar {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-limpar {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.btn-calcular {
+    padding: 10px;
+    color: #000000;
+    background-color: #caf0f8;
+    border-radius: 10px;
+    border-color: #caf0f8;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.calculadora {
+    width: 500px;
+    background-color: #00b4d8;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.visor {
+    background-color: #caf0f8;
+    color: #000000;
+    text-align: right;
+    padding: 10px;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

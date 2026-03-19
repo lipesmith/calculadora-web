@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculadora">
+        <div class="visor">0</div>
+        <div class="botoes">
+            <button class="btn-n7" onclick="digitar('7')">7</button> <button class="btn-n8" onclick="digitar('8')">8</button> 
+            <button class="btn-n9" onclick="digitar('9')">9</button> <button class="btn-divisao" onclick="digitar('/')">/</button>
+            <button class="btn-n4" onclick="digitar('4')">4</button> <button class="btn-n5" onclick="digitar('5')">5</button> 
+            <button class="btn-n6" onclick="digitar('6')">6</button> <button class="btn-multiplicar" onclick="digitar('*')">*</button>
+            <button class="btn-n1" onclick="digitar('1')">1</button> <button class="btn-n2" onclick="digitar('2')">2</button> 
+            <button class="btn-n3" onclick="digitar('3')">3</button> <button class="btn-subtracao" onclick="digitar('-')">-</button>
+            <button class="btn-n0" onclick="digitar('0')">0</button> <button class="btn-limpar" onclick="limpar()">C</button> 
+            <button class="btn-calcular" onclick="calcular()">=</button> <button class="btn-adicao" onclick="digitar('+')">+</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
